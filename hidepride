@@ -1,0 +1,8 @@
+#fraOrganizationBlock {
+display: none;
+}
+
+/*completely invisible/*
+#about {
+display: none;
+}
